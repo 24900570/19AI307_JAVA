@@ -1,4 +1,4 @@
-[# Ex.No:1(A) CLASS & OBJECTS
+# Ex.No:1(A) CLASS & OBJECTS
 
 ## AIM:
 To create a class named 'Student' with String variable 'name' and String variable 'address'.
@@ -51,4 +51,3 @@ public class Main
 Thus, the class named 'Student' with String variable 'name' and String variable 'address' was created successfully.
 
 
-](https://github.com/DILLIGANESAN-K/19AI307_JAVA/tree/main/Module-01)
